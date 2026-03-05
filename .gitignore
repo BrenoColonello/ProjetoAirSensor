@@ -1,0 +1,13 @@
+# .NET build artifacts
+bin/
+obj/
+
+# IDE
+.vs/
+.vscode/
+
+# User-specific files
+*.user
+*.suo
+*.cache
+*.log
